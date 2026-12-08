@@ -13,7 +13,15 @@ An M31A extension packaging the Apache-2.0 licensed `frontend-design` skill from
 m31a extensions install https://github.com/eshanized/m31a-frontend-design
 ```
 
-Or browse and install interactively inside M31A via `/extensions explore`.
+View on the [M31A Extension Catalogue](https://m31a.tonmoyinfrastructure.org/extensions/m31a-frontend-design) or browse interactively inside M31A via `/extensions explore`.
+
+Manage the installed extension with:
+
+```bash
+m31a extensions list
+m31a extensions update m31a-frontend-design
+m31a extensions uninstall m31a-frontend-design
+```
 
 ## Usage Examples
 
